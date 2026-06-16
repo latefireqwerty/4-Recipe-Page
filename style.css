@@ -1,0 +1,120 @@
+@font-face{
+    font-family: 'Outfit';
+    src: url('assets/fonts/outfit/Outfit-VariableFont_wght.ttf') format('truetype');
+    font-weight: 400 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face{
+    font-family: 'Young Serif';
+    src: url('assets/fonts/young-serif/YoungSerif-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Outfit', sans-serif;
+    background-color: hsl(29, 34%, 83%);
+}
+
+.recipe{
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(330, 100%, 98%);
+    max-width: 50%;
+    width: 50%;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.prepTime{
+    background-color: hsl(335, 90%, 96%);
+    border-radius: 10px;
+}
+
+.prepTime p{
+    color: hsl(334, 45%, 25%);
+    padding-left: 20px;
+}
+
+.prepTime li{
+    padding-left: 20px;
+    line-height: 1.5em;
+}
+
+.prepTime li::marker{
+    color: hsl(334, 45%, 25%);
+}
+
+.ingredients h2{
+    color: hsl(14, 45%, 36%);
+}
+
+.ingredients li{
+    padding-left: 20px;
+    line-height: 2em;
+}
+
+.ingredients li::marker{
+    color: hsl(14, 45%, 36%);
+}
+
+.instructions h2{
+    color: hsl(14, 45%, 36%);
+}
+
+.instructions li{
+    padding-left: 20px;
+    line-height: 2em;
+}
+
+.instructions li::marker{
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+
+.nutrition h2{
+    color: hsl(14, 45%, 36%);
+}
+
+table{
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td{
+    line-height: 2em;
+    padding-left: 2vw;
+    border-bottom: 1px solid hsl(7, 9%, 83%);
+}
+
+td:nth-child(2){
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+
+tr:last-child td{
+    border-bottom: none;
+}
+
+hr{
+    border: none;
+    border-top: 1px solid hsl(7, 9%, 83%);
+    margin: 20px 0;
+}
+
+
+
