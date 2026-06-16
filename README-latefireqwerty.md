@@ -16,8 +16,6 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 - [Author](#author)
 - [Acknowledgments](#acknowledgments)
 
-**Note: Delete this note and update the table of contents based on what sections you keep.**
-
 ## Overview
 
 ### Screenshot
@@ -27,8 +25,8 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [https://github.com/latefireqwerty/4-Recipe-Page](https://github.com/latefireqwerty/4-Recipe-Page)
+- Live Site URL: [https://latefireqwerty.github.io/4-Recipe-Page/](https://your-live-site-url.com)
 
 ## My process
 
